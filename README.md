@@ -115,8 +115,8 @@ Each practical folder contains:
 ---
 
 ## Author
-Manoj Pawar  
-(23030331245027)
+Atharv Ardad 
+(23030331245007)
 B.Tech – Computer Engineering
 
 ---
